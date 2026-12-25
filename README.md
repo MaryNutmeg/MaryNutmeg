@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello there, I'm MaryNutmeg
 
-<!--
-**MaryNutmeg/MaryNutmeg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Indie hacker.
 
-Here are some ideas to get you started:
+**Tech I use:** Python & Flask, Lua, Haskell, Rust, Go & PostgreSQL, Swift & iOS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Native German, fluent Bulgarian
+
+### Off-screen
+
+- Into hiking
+- A firm believer in good documentation
+
+### A few things about me
+
+- 🗣️ Speaks Vietnamese & Hungarian
+- 📍 Based in Christchurch, New Zealand
+- 🌱 Learning Mandarin and Hindi
+
+### On my radar
+
+- type systems
+- web performance
+- distributed systems
+
+_Always happy to talk shop._
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
